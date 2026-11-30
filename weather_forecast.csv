@@ -1,78 +1,78 @@
 city,forecast_date,temp_max,temp_min,precipitation,wind_speed,condition
-Lagos,2026-11-29,30.9,27.0,2.3,13.2,Moderate Drizzle 🌦️
-Lagos,2026-11-30,30.4,26.4,3.7,13.2,Slight Showers 🌦️
-Lagos,2026-12-01,30.3,25.4,5.1,12.8,Slight Showers 🌦️
-Lagos,2026-12-02,30.9,26.1,0.8,11.3,Light Drizzle 🌦️
-Lagos,2026-12-03,30.3,26.7,5.7,11.8,Moderate Drizzle 🌦️
-Lagos,2026-12-04,29.3,25.1,3.6,10.4,Dense Drizzle 🌧️
-Lagos,2026-12-05,31.0,26.0,0.0,9.7,Mainly Clear 🌤️
-Abuja,2026-11-29,35.7,26.1,0.0,13.6,Overcast ☁️
-Abuja,2026-11-30,34.3,24.4,0.0,10.5,Overcast ☁️
-Abuja,2026-12-01,33.7,25.3,0.0,6.0,Mainly Clear 🌤️
-Abuja,2026-12-02,33.0,24.6,0.0,12.4,Clear Sky ☀️
-Abuja,2026-12-03,33.0,24.5,0.0,11.1,Mainly Clear 🌤️
-Abuja,2026-12-04,34.0,25.0,0.0,15.4,Overcast ☁️
-Abuja,2026-12-05,33.8,24.6,0.0,14.4,Mainly Clear 🌤️
-Kano,2026-11-29,33.7,20.2,0.0,13.8,Overcast ☁️
-Kano,2026-11-30,32.9,20.1,0.0,14.3,Overcast ☁️
-Kano,2026-12-01,32.2,19.2,0.0,13.3,Overcast ☁️
-Kano,2026-12-02,31.8,19.2,0.0,13.6,Overcast ☁️
-Kano,2026-12-03,30.8,19.0,0.0,14.2,Overcast ☁️
-Kano,2026-12-04,30.7,19.3,0.0,15.9,Partly Cloudy ⛅
-Kano,2026-12-05,30.6,19.1,0.0,16.0,Mainly Clear 🌤️
-Port Harcourt,2026-11-29,34.1,25.7,4.7,13.1,Slight Showers 🌦️
-Port Harcourt,2026-11-30,32.6,24.6,5.6,10.3,Slight Showers 🌦️
-Port Harcourt,2026-12-01,33.1,24.5,0.7,15.1,Light Drizzle 🌦️
-Port Harcourt,2026-12-02,33.3,24.4,0.0,14.2,Mainly Clear 🌤️
-Port Harcourt,2026-12-03,31.0,24.9,0.6,8.8,Light Drizzle 🌦️
-Port Harcourt,2026-12-04,34.3,25.3,0.6,12.1,Light Drizzle 🌦️
-Port Harcourt,2026-12-05,34.3,24.7,0.0,14.2,Mainly Clear 🌤️
-Ibadan,2026-11-29,34.0,25.6,0.2,16.4,Light Drizzle 🌦️
-Ibadan,2026-11-30,34.1,25.4,0.7,16.4,Light Drizzle 🌦️
-Ibadan,2026-12-01,34.4,25.0,0.4,13.9,Light Drizzle 🌦️
-Ibadan,2026-12-02,34.4,25.2,0.0,11.4,Overcast ☁️
-Ibadan,2026-12-03,33.8,25.2,0.9,11.2,Light Drizzle 🌦️
-Ibadan,2026-12-04,34.3,25.0,0.6,11.5,Light Drizzle 🌦️
-Ibadan,2026-12-05,34.9,24.1,0.0,6.3,Overcast ☁️
-Enugu,2026-11-29,34.5,25.4,1.1,13.0,Moderate Drizzle 🌦️
-Enugu,2026-11-30,33.6,24.0,0.6,10.3,Light Drizzle 🌦️
-Enugu,2026-12-01,33.8,24.2,0.0,11.3,Overcast ☁️
-Enugu,2026-12-02,34.1,24.2,0.0,10.9,Foggy 🌫️
-Enugu,2026-12-03,32.9,23.3,0.0,8.0,Overcast ☁️
-Enugu,2026-12-04,34.5,25.1,0.0,9.6,Overcast ☁️
-Enugu,2026-12-05,34.7,23.9,0.0,9.7,Overcast ☁️
-Kaduna,2026-11-29,34.5,21.0,0.0,15.2,Overcast ☁️
-Kaduna,2026-11-30,33.0,20.1,0.0,16.2,Overcast ☁️
-Kaduna,2026-12-01,32.6,19.0,0.0,15.5,Clear Sky ☀️
-Kaduna,2026-12-02,32.0,19.3,0.0,16.3,Mainly Clear 🌤️
-Kaduna,2026-12-03,31.5,19.4,0.0,16.0,Clear Sky ☀️
-Kaduna,2026-12-04,31.7,19.6,0.0,16.9,Clear Sky ☀️
-Kaduna,2026-12-05,31.1,19.5,0.0,17.4,Mainly Clear 🌤️
-Benin City,2026-11-29,34.3,26.1,2.4,13.5,Slight Showers 🌦️
-Benin City,2026-11-30,33.2,25.3,0.7,12.5,Light Drizzle 🌦️
-Benin City,2026-12-01,33.3,24.7,1.2,13.6,Light Drizzle 🌦️
-Benin City,2026-12-02,33.5,24.3,3.6,9.3,Slight Showers 🌦️
-Benin City,2026-12-03,32.0,24.7,2.1,11.2,Light Drizzle 🌦️
-Benin City,2026-12-04,32.5,24.6,1.8,9.1,Light Drizzle 🌦️
-Benin City,2026-12-05,33.1,24.9,0.6,8.5,Light Drizzle 🌦️
-Jos,2026-11-29,31.1,20.4,0.0,15.6,Overcast ☁️
-Jos,2026-11-30,29.8,18.9,0.0,16.0,Overcast ☁️
-Jos,2026-12-01,29.5,17.2,0.0,14.1,Overcast ☁️
-Jos,2026-12-02,28.7,17.3,0.0,14.5,Clear Sky ☀️
-Jos,2026-12-03,29.2,16.6,0.0,15.6,Partly Cloudy ⛅
-Jos,2026-12-04,29.2,17.2,0.0,15.5,Overcast ☁️
-Jos,2026-12-05,28.1,16.3,0.0,17.2,Partly Cloudy ⛅
-Maiduguri,2026-11-29,35.8,20.4,0.0,16.0,Overcast ☁️
-Maiduguri,2026-11-30,34.2,19.6,0.0,15.1,Overcast ☁️
-Maiduguri,2026-12-01,33.1,18.8,0.0,13.8,Overcast ☁️
-Maiduguri,2026-12-02,33.0,18.6,0.0,12.6,Mainly Clear 🌤️
-Maiduguri,2026-12-03,32.7,18.5,0.0,13.4,Clear Sky ☀️
-Maiduguri,2026-12-04,32.3,19.3,0.0,14.3,Overcast ☁️
-Maiduguri,2026-12-05,31.9,19.0,0.0,14.6,Clear Sky ☀️
-Uyo,2026-11-29,31.5,25.5,2.1,12.8,Moderate Drizzle 🌦️
-Uyo,2026-11-30,32.0,24.3,3.3,14.3,Slight Showers 🌦️
-Uyo,2026-12-01,32.6,23.8,0.4,12.4,Light Drizzle 🌦️
-Uyo,2026-12-02,32.8,23.4,0.0,12.6,Partly Cloudy ⛅
-Uyo,2026-12-03,31.1,23.7,0.6,12.8,Light Drizzle 🌦️
-Uyo,2026-12-04,33.2,24.4,1.2,11.0,Light Drizzle 🌦️
-Uyo,2026-12-05,33.9,23.7,0.0,10.1,Clear Sky ☀️
+Lagos,2026-11-30,31.0,27.0,4.7,12.7,Dense Drizzle 🌧️
+Lagos,2026-12-01,29.5,24.9,4.8,10.5,Slight Showers 🌦️
+Lagos,2026-12-02,30.3,26.1,1.8,11.5,Light Drizzle 🌦️
+Lagos,2026-12-03,30.2,26.1,3.8,11.5,Slight Showers 🌦️
+Lagos,2026-12-04,29.2,25.3,1.2,9.8,Light Drizzle 🌦️
+Lagos,2026-12-05,30.7,25.9,0.6,10.3,Light Drizzle 🌦️
+Lagos,2026-12-06,30.1,26.7,1.8,9.9,Light Drizzle 🌦️
+Abuja,2026-11-30,34.4,25.4,0.0,10.5,Overcast ☁️
+Abuja,2026-12-01,33.3,23.2,0.0,8.8,Mainly Clear 🌤️
+Abuja,2026-12-02,33.7,24.4,0.0,11.5,Clear Sky ☀️
+Abuja,2026-12-03,33.5,24.1,0.0,10.2,Clear Sky ☀️
+Abuja,2026-12-04,33.2,23.3,0.0,9.1,Overcast ☁️
+Abuja,2026-12-05,33.4,25.4,0.0,13.7,Mainly Clear 🌤️
+Abuja,2026-12-06,33.4,24.1,0.0,18.6,Mainly Clear 🌤️
+Kano,2026-11-30,33.0,20.5,0.0,14.0,Overcast ☁️
+Kano,2026-12-01,31.9,19.0,0.0,12.6,Partly Cloudy ⛅
+Kano,2026-12-02,31.3,18.6,0.0,14.3,Mainly Clear 🌤️
+Kano,2026-12-03,31.2,18.8,0.0,13.6,Mainly Clear 🌤️
+Kano,2026-12-04,31.5,18.7,0.0,13.8,Mainly Clear 🌤️
+Kano,2026-12-05,30.4,19.2,0.0,14.9,Overcast ☁️
+Kano,2026-12-06,29.3,18.5,0.0,16.9,Overcast ☁️
+Port Harcourt,2026-11-30,31.8,25.1,5.5,11.3,Slight Showers 🌦️
+Port Harcourt,2026-12-01,31.9,24.6,2.3,11.4,Moderate Drizzle 🌦️
+Port Harcourt,2026-12-02,32.9,24.3,0.0,13.6,Overcast ☁️
+Port Harcourt,2026-12-03,31.6,25.2,0.0,9.9,Overcast ☁️
+Port Harcourt,2026-12-04,34.3,24.9,0.3,10.5,Light Drizzle 🌦️
+Port Harcourt,2026-12-05,34.1,25.1,0.0,11.6,Overcast ☁️
+Port Harcourt,2026-12-06,34.7,25.6,0.6,11.6,Light Drizzle 🌦️
+Ibadan,2026-11-30,34.2,25.4,0.9,15.6,Light Drizzle 🌦️
+Ibadan,2026-12-01,32.4,24.6,2.4,10.1,Slight Showers 🌦️
+Ibadan,2026-12-02,33.8,24.1,0.1,14.0,Light Drizzle 🌦️
+Ibadan,2026-12-03,33.3,25.2,0.0,16.6,Overcast ☁️
+Ibadan,2026-12-04,33.3,25.0,0.3,9.0,Light Drizzle 🌦️
+Ibadan,2026-12-05,33.8,24.1,0.0,8.9,Overcast ☁️
+Ibadan,2026-12-06,34.7,24.6,0.0,10.5,Overcast ☁️
+Enugu,2026-11-30,33.5,24.9,2.2,13.0,Thunderstorm ⛈️
+Enugu,2026-12-01,32.9,23.3,0.3,10.7,Light Drizzle 🌦️
+Enugu,2026-12-02,33.9,23.4,0.0,10.1,Foggy 🌫️
+Enugu,2026-12-03,33.5,23.5,0.0,11.5,Foggy 🌫️
+Enugu,2026-12-04,34.8,24.5,0.0,10.0,Partly Cloudy ⛅
+Enugu,2026-12-05,35.0,24.1,0.0,10.3,Partly Cloudy ⛅
+Enugu,2026-12-06,33.7,23.7,0.0,10.1,Overcast ☁️
+Kaduna,2026-11-30,33.3,20.8,0.0,16.6,Overcast ☁️
+Kaduna,2026-12-01,32.6,18.7,0.0,14.7,Clear Sky ☀️
+Kaduna,2026-12-02,31.6,18.5,0.0,17.4,Clear Sky ☀️
+Kaduna,2026-12-03,31.6,18.6,0.0,16.2,Clear Sky ☀️
+Kaduna,2026-12-04,32.0,19.1,0.0,15.4,Overcast ☁️
+Kaduna,2026-12-05,31.1,19.7,0.0,16.2,Overcast ☁️
+Kaduna,2026-12-06,30.7,19.5,0.0,19.1,Mainly Clear 🌤️
+Benin City,2026-11-30,32.5,25.7,3.6,10.9,Dense Drizzle 🌧️
+Benin City,2026-12-01,32.7,24.8,2.5,14.8,Moderate Drizzle 🌦️
+Benin City,2026-12-02,33.1,23.7,2.3,12.6,Slight Showers 🌦️
+Benin City,2026-12-03,31.1,24.4,2.0,11.0,Light Drizzle 🌦️
+Benin City,2026-12-04,32.3,24.5,2.4,8.8,Moderate Drizzle 🌦️
+Benin City,2026-12-05,33.4,24.7,1.8,9.3,Moderate Drizzle 🌦️
+Benin City,2026-12-06,32.5,24.9,1.2,8.4,Light Drizzle 🌦️
+Jos,2026-11-30,30.3,18.8,0.0,16.5,Partly Cloudy ⛅
+Jos,2026-12-01,29.7,17.4,0.0,14.5,Clear Sky ☀️
+Jos,2026-12-02,28.7,17.8,0.0,16.4,Clear Sky ☀️
+Jos,2026-12-03,29.8,16.9,0.0,14.8,Clear Sky ☀️
+Jos,2026-12-04,29.1,17.3,0.0,14.4,Overcast ☁️
+Jos,2026-12-05,28.4,16.9,0.0,17.0,Overcast ☁️
+Jos,2026-12-06,27.4,15.6,0.0,17.3,Overcast ☁️
+Maiduguri,2026-11-30,34.1,19.6,0.0,15.4,Overcast ☁️
+Maiduguri,2026-12-01,33.0,17.9,0.0,13.0,Partly Cloudy ⛅
+Maiduguri,2026-12-02,32.8,18.6,0.0,14.3,Clear Sky ☀️
+Maiduguri,2026-12-03,32.8,18.6,0.0,14.8,Clear Sky ☀️
+Maiduguri,2026-12-04,32.4,19.5,0.0,13.9,Mainly Clear 🌤️
+Maiduguri,2026-12-05,32.2,19.1,0.0,14.4,Overcast ☁️
+Maiduguri,2026-12-06,31.0,18.6,0.0,14.4,Partly Cloudy ⛅
+Uyo,2026-11-30,31.8,24.3,2.7,13.7,Slight Showers 🌦️
+Uyo,2026-12-01,31.6,24.0,2.6,10.6,Moderate Drizzle 🌦️
+Uyo,2026-12-02,32.8,24.2,0.1,11.7,Light Drizzle 🌦️
+Uyo,2026-12-03,31.5,24.4,0.8,11.1,Light Drizzle 🌦️
+Uyo,2026-12-04,32.4,24.0,1.2,11.1,Light Drizzle 🌦️
+Uyo,2026-12-05,32.9,24.1,0.3,12.0,Light Drizzle 🌦️
+Uyo,2026-12-06,33.0,24.4,0.6,10.4,Light Drizzle 🌦️
