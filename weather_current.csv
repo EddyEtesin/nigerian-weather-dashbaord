@@ -1,12 +1,12 @@
 city,date,time,temperature,humidity,wind_speed,precipitation,condition
-Lagos,2026-12-10,22:12,27.9,84,8.4,0.0,Clear Sky ☀️
-Abuja,2026-12-10,22:12,27.8,27,3.7,0.0,Clear Sky ☀️
-Kano,2026-12-10,22:12,22.7,24,12.4,0.0,Overcast ☁️
-Port Harcourt,2026-12-10,22:12,27.4,80,7.6,0.0,Clear Sky ☀️
-Ibadan,2026-12-10,22:12,25.8,75,8.7,0.0,Clear Sky ☀️
-Enugu,2026-12-10,22:12,27.6,32,7.0,0.0,Clear Sky ☀️
-Kaduna,2026-12-10,22:12,23.4,27,12.0,0.0,Overcast ☁️
-Benin City,2026-12-10,22:12,26.1,79,9.7,0.0,Partly Cloudy ⛅
-Jos,2026-12-10,22:12,20.9,29,6.3,0.0,Mainly Clear 🌤️
-Maiduguri,2026-12-10,22:12,22.5,29,10.6,0.0,Partly Cloudy ⛅
-Uyo,2026-12-10,22:12,26.8,83,10.3,0.0,Clear Sky ☀️
+Lagos,2026-12-11,23:04,27.5,89,8.8,0.0,Clear Sky ☀️
+Abuja,2026-12-11,23:04,26.9,34,5.9,0.0,Clear Sky ☀️
+Kano,2026-12-11,23:04,22.9,26,9.9,0.0,Clear Sky ☀️
+Port Harcourt,2026-12-11,23:04,27.0,85,7.8,0.0,Mainly Clear 🌤️
+Ibadan,2026-12-11,23:04,25.3,92,7.9,0.0,Clear Sky ☀️
+Enugu,2026-12-11,23:04,26.3,57,6.3,0.0,Clear Sky ☀️
+Kaduna,2026-12-11,23:04,22.7,31,11.6,0.0,Clear Sky ☀️
+Benin City,2026-12-11,23:04,26.5,84,8.5,0.0,Clear Sky ☀️
+Jos,2026-12-11,23:04,20.4,29,11.2,0.0,Clear Sky ☀️
+Maiduguri,2026-12-11,23:04,22.7,25,12.4,0.0,Partly Cloudy ⛅
+Uyo,2026-12-11,23:04,26.8,86,10.6,0.0,Mainly Clear 🌤️
